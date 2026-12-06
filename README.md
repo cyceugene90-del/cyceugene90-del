@@ -8,13 +8,30 @@ I'm a cybersecurity practitioner with a background in security operations, strat
 
 ---
 
+### 🔬 Latest research
+
+**[Can small open-weight LLMs write working detection rules?](https://github.com/cyceugene90-del/ai-sigma-generator/blob/main/REPORT.md)** (December 2026)
+
+I benchmarked four local models (Llama 3.2, Qwen 2.5, Gemma 3 and Qwen2.5-Coder) on writing Sigma rules for 12 attack techniques, scored automatically against hidden attack and benign events.
+
+- **0 of 144** rules from the 3–4B models worked. The best 7B model managed 3 of 24, and none was production-ready.
+- The most dangerous bug was **silent**: duplicate YAML keys that quietly delete part of a rule while everything still validates.
+- Small models **copy examples from the prompt**, so the best model tagged every rule with the ATT&CK technique shown as an example.
+
+**Takeaway:** treat local models as assistants, not authors, and validate every AI-written rule automatically.
+
+---
+
 ### 🚀 Projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[detection-as-code](https://github.com/cyceugene90-del/detection-as-code)** | Sigma detection rules mapped to MITRE ATT&CK, unit-tested against sample attack and benign events, and converted to Splunk SPL by a CI pipeline | Sigma, Python, pySigma, GitHub Actions |
-| **secure-pipeline-template** *(in progress)* | A reusable CI/CD pipeline with code, secret and container scanning plus SBOM generation | GitHub Actions, Semgrep, Gitleaks, Trivy |
-| **ai-alert-triage** *(planned)* | An LLM-assisted tool that ranks and summarises security alerts for analysts | Python, open-weight LLMs |
+| **[ai-sigma-generator](https://github.com/cyceugene90-del/ai-sigma-generator)** | Benchmarks LLMs at writing Sigma rules: validity, detection against hidden events, false positives and ATT&CK mapping. Runs free open-weight models on GitHub Actions, and is hardened against hostile model output (ReDoS, YAML bombs). | Python, pySigma, Ollama, GitHub Actions |
+| **[detection-as-code](https://github.com/cyceugene90-del/detection-as-code)** | 10 Sigma rules mapped to MITRE ATT&CK, tested against attack events, **26 evasion variants** and benign look-alikes, and converted to Splunk SPL in CI | Sigma, Python, pySigma, GitHub Actions |
+
+Both repos run security scanning on every change (Bandit, pip-audit, Semgrep, actionlint), with SHA-pinned actions and Dependabot.
+
+**Next up:** a reusable secure CI/CD pipeline template (code, secret and container scanning, SBOMs), and testing whether larger models cross the "usable detection" threshold.
 
 ---
 
@@ -27,14 +44,6 @@ I'm a cybersecurity practitioner with a background in security operations, strat
 | ⚙️ **DevSecOps** | CI/CD, infrastructure as code, containerisation, secure development |
 | 🧪 **Cyber Experimentation** | Cyber ranges, threat emulation, capability validation, rapid prototyping |
 | 🔁 **Automation** | Python, workflow orchestration, security automation |
-
----
-
-### 🔭 Currently exploring
-
-- Agentic AI for autonomous and semi-autonomous cyber defence
-- Running open-weight LLMs on-premises for security use cases
-- Getting from experiment to operational deployment faster
 
 ---
 
