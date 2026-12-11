@@ -10,6 +10,21 @@ Expect a mix of small experiments, technical benchmarks, proof-of-concepts and m
 
 ## 🧪 Recent Experiments
 
+### Does my security pipeline actually catch anything? (December 2026)
+
+I wanted a security pipeline I could drop into any repo, but I also wanted proof that each scanner actually fires, not just a green tick.
+
+So I built one with Gitleaks, Semgrep, Trivy, pip-audit and hadolint, plus a "canary" that plants known problems (fake keys, `eval()`, a vulnerable package, a root container, an end-of-life base image) and fails if any stage stays quiet.
+
+A few things stood out:
+
+- All 8 planted issues were caught, and the clean sample app came back with zero findings. The whole thing runs in under a minute and a half.
+- Overlap matters. Gitleaks caught a fake GitHub token that Semgrep's secret rules missed.
+- Being detected is not the same as being blocked. The `latest` tag was only ever reported as medium, so on its own it would sail through a typical gate.
+- The newest official Python base image already had 12 fixable high-severity vulnerabilities, and Semgrep itself ships with two vulnerable dependencies.
+
+My takeaway? A green pipeline only means "nothing known was found". Testing the scanners themselves is the only way to know they are actually doing their job.
+
 ### Can small open-weight LLMs write working detection rules? (December 2026)
 
 I wanted to find out whether smaller LLMs running on modest hardware could generate reliable Sigma detection rules.
@@ -28,6 +43,7 @@ My takeaway? Smaller LLMs can be useful assistants in detection engineering, but
 
 | Project | Description |
 |---|---|
+| [secure-pipeline-template](https://github.com/cyceugene90-del/secure-pipeline-template) | A reusable GitHub Actions security pipeline (secrets, code, dependencies, containers and SBOM) with a canary that proves every scanner still fires. |
 | [ai-sigma-generator](https://github.com/cyceugene90-del/ai-sigma-generator) | Exploring how well different LLMs generate Sigma detection rules, with automated evaluation of validity, detection accuracy, false positives and MITRE ATT&CK mapping. |
 | [detection-as-code](https://github.com/cyceugene90-del/detection-as-code) | Experimenting with managing detection rules like software, including automated testing, validation and conversion to Splunk queries through CI/CD. |
 
