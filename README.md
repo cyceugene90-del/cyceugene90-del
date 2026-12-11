@@ -37,9 +37,9 @@ My takeaway? Smaller LLMs can be useful assistants in detection engineering, but
 
 | Project | Description |
 |---|---|
-| [secure-pipeline-template](https://github.com/cyceugene90-del/secure-pipeline-template) | A reusable GitHub Actions security pipeline (secrets, code, dependencies, containers and SBOM) with a canary that proves every scanner still fires. |
-| [ai-sigma-generator](https://github.com/cyceugene90-del/ai-sigma-generator) | Exploring how well different LLMs generate Sigma detection rules, with automated evaluation of validity, detection accuracy, false positives and MITRE ATT&CK mapping. |
-| [detection-as-code](https://github.com/cyceugene90-del/detection-as-code) | Experimenting with managing detection rules like software, including automated testing, validation and conversion to Splunk queries through CI/CD. |
+| [secure-pipeline-template](https://github.com/cyceugene90-del/secure-pipeline-template) | A drop-in security pipeline for GitHub Actions, plus a canary that plants known problems to check every scanner is doing its job. |
+| [ai-sigma-generator](https://github.com/cyceugene90-del/ai-sigma-generator) | Testing whether LLMs can write Sigma rules that actually catch attacks, not just rules that look right. |
+| [detection-as-code](https://github.com/cyceugene90-del/detection-as-code) | Managing detection rules like software: tested against attacks and benign look-alikes, then converted to Splunk searches in CI. |
 
 More experiments to come as I find interesting things to explore and time to build them.
 
