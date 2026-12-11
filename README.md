@@ -41,17 +41,16 @@ My takeaway? Smaller LLMs can be useful assistants in detection engineering, but
 | [ai-sigma-generator](https://github.com/cyceugene90-del/ai-sigma-generator) | Testing whether LLMs can write Sigma rules that actually catch attacks, not just rules that look right. |
 | [detection-as-code](https://github.com/cyceugene90-del/detection-as-code) | Managing detection rules like software: tested against attacks and benign look-alikes, then converted to Splunk searches in CI. |
 
-More experiments to come as I find interesting things to explore and time to build them.
+More to come as I find things worth poking at.
 
-## 🔍 Things I Am Interested In
+## 🔍 Stuff I Like Poking At
 
-- **Cyber Defence:** Detection engineering, threat hunting, incident response and digital forensics.
-- **Artificial Intelligence:** LLMs, agentic AI, model benchmarking, RAG and local AI deployment.
-- **AI for Cybersecurity:** Exploring where AI can genuinely add value to cyber defence.
-- **DevSecOps:** CI/CD, containerisation, infrastructure as code and secure development.
-- **Cyber Experimentation:** Cyber ranges, threat emulation, technology evaluation and rapid prototyping.
-- **Automation:** Finding smarter and simpler ways to get things done.
-- **Emerging Technologies:** Exploring new tools, frameworks and technologies simply because they are interesting.
+- How far AI can really go in cyber defence, and where it falls over
+- Small local models I can run on my own hardware
+- Detection engineering, threat hunting and DFIR
+- Building things securely: CI/CD, containers and infrastructure as code
+- Cyber ranges, threat emulation and quick prototypes
+- Automating the boring stuff
 
 ## 💡 A Little About How I Think
 
@@ -59,13 +58,11 @@ I am a big believer in learning by experimenting.
 
 Not every experiment needs to become a product, and not every new technology needs to solve a problem. Sometimes, understanding why something does not work is just as valuable as getting it to work.
 
-That said, I am particularly interested in technologies that solve real problems, reduce unnecessary manual effort and allow people to focus on work that requires human judgement.
-
 This space is as much about documenting what I learn as it is about sharing what I build.
 
 ## 📫 Connect
 
-Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/eugene-chiang-539290188/).
+Say hi on [LinkedIn](https://www.linkedin.com/in/eugene-chiang-539290188/).
 
 ---
 
