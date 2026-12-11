@@ -1,12 +1,6 @@
 # Hi, I am Eugene Chiang 👋
 
-I am a cybersecurity practitioner with a background spanning security operations, strategic planning, cyber defence and technology experimentation. Over the years, my work has evolved from security operations to exploring emerging technologies, leading technical teams and finding ways to put technology to practical use.
-
-I enjoy exploring how things work, experimenting with new technologies and challenging assumptions about what technology can and cannot do.
-
-This GitHub is essentially my personal playground. It is where I experiment with ideas, build things out of curiosity and occasionally discover that something does not work quite as well as I thought it would.
-
-Expect a mix of small experiments, technical benchmarks, proof-of-concepts and more ambitious side projects across cybersecurity, AI, automation and infrastructure.
+Mostly I am just exploring what AI can actually do in security, and what it cannot. This GitHub is my mini proof-of-concept area, where I test ideas, break things and write down what I find. I will also share my test results and assessments here, including the ones that do not work out.
 
 ## 🧪 Recent Experiments
 
